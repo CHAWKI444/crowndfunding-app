@@ -99,20 +99,18 @@ const Contact: React.FC = () => {
               <div className="space-y-4">
                 <div>
                   <h3 className="font-medium">Email</h3>
-                  <p className="text-muted-foreground">contact@beecoder.tn</p>
+                  <p className="text-muted-foreground">chawkijadi15@gmail.com</p>
                 </div>
                 
                 <div>
                   <h3 className="font-medium">Téléphone</h3>
-                  <p className="text-muted-foreground">+216 58 84 00 64</p>
+                  <p className="text-muted-foreground">Disponible par email</p>
                 </div>
                 
                 <div>
                   <h3 className="font-medium">Adresse</h3>
                   <p className="text-muted-foreground">
-                    Parc Technologique El Ghazela<br />
-                    Ariana 2088<br />
-                    Tunis
+                    Projet de Chawki Eljaddi
                   </p>
                 </div>
                 

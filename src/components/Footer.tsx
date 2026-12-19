@@ -66,9 +66,7 @@ const Footer: React.FC = () => {
         </div>
         
         <div className="mt-8 pt-8 border-t border-border/40 text-muted-foreground text-sm flex flex-col md:flex-row justify-between items-center">
-          <p>© {currentYear} Crowdfunding. By <a href="https://www.beecoders.tn/" className="hover:text-primary transition-colors">
-              Beecoder
-            </a></p>
+          <p>© {currentYear} Crowdfunding. By Chawki Eljaddi</p>
           <div className="flex gap-4 mt-4 md:mt-0">
             <button type="button" className="hover:text-primary transition-colors bg-transparent border-none p-0 m-0 underline cursor-pointer">
               Mentions légales

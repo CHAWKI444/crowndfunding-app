@@ -27,13 +27,13 @@ const About: React.FC = () => {
             <h2 className="text-2xl font-semibold mb-4">Qui sommes-nous ?</h2>
             
             <p className="mb-6">
-              Fondée en 2023, FundingPulse est née de la conviction que le financement participatif peut être un puissant vecteur de changement social et d'innovation. Notre équipe est composée de professionnels passionnés par l'entrepreneuriat social et convaincus que chaque idée mérite une chance de se concrétiser.
+              Fondée en 2023 par Chawki Eljaddi, cette plateforme est née de la conviction que le financement participatif peut être un puissant vecteur de changement social et d'innovation. Notre équipe est composée de professionnels passionnés par l'entrepreneuriat social et convaincus que chaque idée mérite une chance de se concrétiser.
             </p>
             
             <h2 className="text-2xl font-semibold mb-4">Notre vision</h2>
             
             <p className="mb-6">
-              Nous croyons en un monde où le financement n'est pas un obstacle à la réalisation de projets porteurs de sens. FundingPulse s'engage à créer un écosystème où créateurs et contributeurs peuvent collaborer facilement pour donner vie à des initiatives qui ont un impact positif sur la société et l'environnement.
+              Nous croyons en un monde où le financement n'est pas un obstacle à la réalisation de projets porteurs de sens. Crowdfunding s'engage à créer un écosystème où créateurs et contributeurs peuvent collaborer facilement pour donner vie à des initiatives qui ont un impact positif sur la société et l'environnement.
             </p>
             
             <h2 className="text-2xl font-semibold mb-4">Nos valeurs</h2>
@@ -49,7 +49,7 @@ const About: React.FC = () => {
             <h2 className="text-2xl font-semibold mb-4">Notre impact</h2>
             
             <p className="mb-6">
-              Depuis notre création, FundingPulse a permis de financer plus de 200 projets dans divers domaines, de l'éducation à l'environnement, en passant par la santé, les arts et l'innovation technologique. Grâce à notre communauté de contributeurs engagés, nous avons aidé à collecter plus de 1,5 million d'euros pour des initiatives qui transforment positivement notre monde.
+              Depuis notre création, Crowdfunding a permis de financer plus de 200 projets dans divers domaines, de l'éducation à l'environnement, en passant par la santé, les arts et l'innovation technologique. Grâce à notre communauté de contributeurs engagés, nous avons aidé à collecter plus de 1,5 million d'euros pour des initiatives qui transforment positivement notre monde.
             </p>
           </div>
           

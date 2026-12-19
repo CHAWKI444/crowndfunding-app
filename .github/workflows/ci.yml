@@ -56,19 +56,19 @@ jobs:
         uses: docker/build-push-action@v6
         with:
           push: true
-          tags: fahmich/crownfunding-app:1.0.${{ github.run_number }}
+          tags: chawkieljaddi/crownfunding-app:1.0.${{ github.run_number }}
       
       - name: chekout argotest repo
         uses: actions/checkout@v3
         with:
-          repository: warteen/crowndfunding-app
+          repository: CHAWKI444/crowndfunding-app
           token: ${{ secrets.GITHUB_TOKEN }}
           path: argocd
           ref: main
 
       - name: update image path 
         run: |
-           sed -i 's|image:.*|image: warteen/crowdfunding-front:latest|' kebernet/deployment.yaml 
+           sed -i 's|image:.*|image: chawkieljaddi/crowdfunding-front:latest|' kebernet/deployment.yaml 
       - name: Commit and push changes
         run: |
           cd argocd

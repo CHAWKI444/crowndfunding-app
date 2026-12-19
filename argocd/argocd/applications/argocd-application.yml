@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/warteen/crowndfunding-app
+    repoURL: https://github.com/CHAWKI444/crowndfunding-app
     targetRevision: main
     path: kebernet
   destination:

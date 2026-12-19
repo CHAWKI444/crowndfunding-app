@@ -21,7 +21,7 @@ interface AuthContextType {
 // uld be in a database
 const initialUsers = [
   { id: 1, name: "Ahmed Neffeti", email: "user@example.com", password: "password", role: "Utilisateur" },
-  { id: 2, name: "Fahmi Chaabouni", email: "admin@example.com", password: "admin123", role: "Administrateur" },
+  { id: 2, name: "Chawki Eljaddi", email: "admin@example.com", password: "admin123", role: "Administrateur" },
 ];
 
 const AuthContext = createContext<AuthContextType | undefined>(undefined);
